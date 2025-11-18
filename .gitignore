@@ -1,0 +1,13 @@
+node_modules/
+backend/node_modules/
+coverage/
+backend/coverage/
+testsprite-reports/
+backend/testsprite-reports/
+.trae/
+.vercel/
+.env
+backend/.env
+*.log
+.DS_Store
+Thumbs.db

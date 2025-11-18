@@ -1,0 +1,48 @@
+{
+  "name": "NyayaAI",
+  "version": "1.0.0",
+  "description": "Node.js backend application for NyayaAI",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "testsprite": "node src/tests/testsprite-final.js",
+    "testsprite:simple": "node src/tests/testsprite-simple.js",
+    "testsprite:manager": "node src/tests/testsprite-manager.js",
+    "testsprite:final": "node src/tests/testsprite-final.js",
+    "testsprite:install": "npm install @testsprite/testsprite-mcp @testsprite/core @testsprite/reporter --save-dev",
+    "testsprite:unit": "node src/tests/testsprite-final.js --suite=unit",
+    "testsprite:integration": "node src/tests/testsprite-final.js --suite=integration",
+    "testsprite:security": "node src/tests/testsprite-final.js --suite=security",
+    "testsprite:performance": "node src/tests/testsprite-final.js --suite=performance",
+    "testsprite:all": "node src/tests/testsprite-final.js --suite=all --coverage",
+    "test:all": "npm run test && npm run testsprite:all"
+  },
+  "dependencies": {
+    "bcrypt": "^5.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.0",
+    "express": "^4.17.1",
+    "express-mongo-sanitize": "^2.2.0",
+    "google-auth-library": "^9.0.0",
+    "jsonwebtoken": "^8.5.1",
+    "mongoose": "^6.0.0",
+    "openai": "^4.0.0",
+    "passport": "^0.6.0",
+    "passport-google-oauth20": "^2.0.0",
+    "xss-clean": "^0.1.4"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "supertest": "^6.3.0",
+    "mongodb-memory-server": "^8.0.0",
+    "@jest/globals": "^29.0.0",
+    "nodemon": "^2.0.15"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
